@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI FinGuard Workspace</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/"><span class="brand-mark"><span>AI</span></span><span class="brand-copy"><strong>AI FinGuard</strong><small>Risk Intelligence</small></span></a>
+    <button class="collapse-button" id="collapse-sidebar" title="Collapse sidebar">‹</button>
+    <nav class="sidebar-nav">
+      <span class="nav-section">Overview</span>
+      <button class="nav-item active" data-page="dashboard" title="Dashboard"><i>⌂</i><span>Dashboard</span></button>
+      <span class="nav-section">Monitoring</span>
+      <button class="nav-item" data-page="transactions" title="Transactions"><i>⇄</i><span>Transactions</span></button>
+      <button class="nav-item" data-page="alerts" title="Fraud Alerts"><i>◉</i><span>Fraud Alerts</span><b id="alert-count">0</b></button>
+      <button class="nav-item" data-page="graph" title="Temporal Graph"><i>◎</i><span>Temporal Graph</span></button>
+      <span class="nav-section">Intelligence</span>
+      <button class="nav-item" data-page="investigation" title="AI Investigation"><i>✦</i><span>AI Investigation</span></button>
+      <button class="nav-item" data-page="resolution" title="AI Auto-Resolution"><i>⚡</i><span>AI Auto-Resolution</span></button>
+      <button class="nav-item" data-page="models" title="Model Performance"><i>▥</i><span>Model Performance</span></button>
+      <button class="nav-item" data-page="explainability" title="Explainable AI"><i>⌁</i><span>Explainable AI</span></button>
+      <span class="nav-section">Advanced AI</span>
+      <button class="nav-item" data-page="privacy" title="Federated Learning"><i>◌</i><span>Federated Learning</span></button>
+      <button class="nav-item" data-page="privacy" title="Privacy & Security"><i>♢</i><span>Privacy & Security</span></button>
+      <button class="nav-item" data-page="privacy" title="Adversarial Testing"><i>⚠</i><span>Adversarial Testing</span></button>
+      <button class="nav-item" data-page="privacy" title="Synthetic Data"><i>⌘</i><span>Synthetic Data</span></button>
+      <span class="nav-section">System</span>
+      <button class="nav-item" data-page="settings" title="Settings"><i>⚙</i><span>Settings</span></button>
+      <button class="nav-item" data-page="documentation" title="Documentation"><i>?</i><span>Documentation</span></button>
+    </nav>
+    <div class="profile-menu"><div class="avatar" id="user-avatar">AD</div><div class="profile-copy"><strong id="user-name">Administrator</strong><small id="user-role">Administrator</small></div><button id="logout-button" title="Logout">↪</button></div>
+  </aside>
+
+  <main class="workspace">
+    <header class="workspace-header">
+      <button class="mobile-menu" id="mobile-menu">☰</button>
+      <div><h1 id="page-title">Dashboard</h1><p id="page-subtitle">Live fraud intelligence</p></div>
+      <div class="header-search"><span>⌕</span><input id="global-search" placeholder="Search transactions, accounts..."></div>
+      <div class="header-actions"><button class="icon-button" id="notification-button" title="Notifications">♧<b id="notification-dot"></b></button><button class="icon-button" id="theme-toggle" title="Theme">◐</button><button class="avatar header-avatar" id="profile-button">AD</button></div>
+    </header>
+    <section id="content" class="workspace-content"></section>
+  </main>
+  <div id="toast-region" class="toast-region"></div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
